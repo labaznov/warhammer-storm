@@ -1,4 +1,22 @@
-# Warhammer Storm
+# Warhammer Storm 2.0
+
+[Demoscene](https://github.com/labaznov?tab=repositories&q=topic%3Ademoscene) · [Motion](https://github.com/labaznov/warhammer-storm-motion) · [Materials](https://github.com/labaznov/warhammer-storm-materials) · [Contacts](https://github.com/labaznov/warhammer-storm-contacts) · [Characters](https://github.com/labaznov/warhammer-storm-characters) · [Environment](https://github.com/labaznov/warhammer-storm-environment)
+
+## Version 2.0
+
+Start with the [Storm 2.0 preview](storm2/README.md). Render a moving brass dial against a wet skyline using just this checkout. Add the Characters and Environment repositories to frame a squad crossing the causeway below a burning cathedral.
+
+| Package | What to use |
+| --- | --- |
+| [Motion](https://github.com/labaznov/warhammer-storm-motion) | Fitted arm swing, wider stance and timed foot contact |
+| [Materials](https://github.com/labaznov/warhammer-storm-materials) | Physical presets, skin scattering and woven fabric |
+| [Contacts](https://github.com/labaznov/warhammer-storm-contacts) | Equipment mounts, cape pressure and contact recovery |
+| [Characters](https://github.com/labaznov/warhammer-storm-characters) | Full-body geometry, equipment, moving cape and banner |
+| [Environment](https://github.com/labaznov/warhammer-storm-environment) | Cathedral, clock, fractured stone and moving light |
+
+The 2.0 renderer uses an independent camera and needs no movie assets. The two original examples remain available below. See [LICENSE](LICENSE) for the MIT licence covering original code.
+
+## Original examples
 
 A travelling light skims the armoured rim of a tide gate. In the rain,
 the edges of the brass catch the light first. As the cloud passes, the
